@@ -1,0 +1,13 @@
+# Kiro settings (contains MCP server config, keep local only)
+.kiro/settings/
+
+# Node
+node_modules/
+.next/
+.env
+.env.local
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
