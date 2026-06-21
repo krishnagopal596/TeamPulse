@@ -1,13 +1,16 @@
-# Kiro settings (contains MCP server config, keep local only)
+# Kiro settings contains local MCP server config.
 .kiro/settings/
 
-# Node
+# Dependencies and build output.
 node_modules/
 .next/
+out/
+
+# Environment files.
 .env
 .env.local
 .env*.local
 
-# OS
+# OS and editor files.
 .DS_Store
 Thumbs.db
